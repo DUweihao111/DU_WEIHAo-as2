@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Online - 100SMILES Dental Care</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1>100SMILES Dental Care</h1>
+            <nav>
+                <a href="Home page.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="staff.html" >Our Team</a>
+                <a href="contact.html">Book Online</a>
+            </nav>
+        </header>
+
+        <div id="main-content">
+            <h2>Online Booking System</h2>
+            <p>100SMILES Dental Care is thrilled to introduce our new online booking system. Please complete the form below.</p>
+
+            <form name="bookingForm" onsubmit="return validateForm()">
+                <fieldset>
+                    <legend>Your Details</legend>
+                    <label for="fname">First Name:</label>
+                    <input type="text" id="fname" name="firstname">
+
+                    <label for="lname">Last Name:</label>
+                    <input type="text" id="lname" name="lastname">
+
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Appointment Info</legend>
+                    
+                    <label for="service">Service Required:</label>
+                    <select id="service" name="service">
+                        <option value="checkup">Annual Dental Check-Up</option>
+                        <option value="cleaning">Teeth Cleaning</option>
+                        <option value="pain">Tooth Pain / Emergency</option>
+                        <option value="consultation">Consultation</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="date">Preferred Date (e.g. 01/01/2025):</label>
+                    <input type="text" id="date" name="date">
+
+                    <label for="new_patient">Are you a new patient?</label>
+                    <select id="new_patient" name="new_patient">
+                        <option value="no">No</option>
+                        <option value="yes">Yes</option>
+                    </select>
+
+                    <label for="notes">Additional Notes:</label>
+                    <textarea id="notes" name="notes" rows="4"></textarea>
+                    
+                    <label>
+                        <input type="checkbox" name="newsletter" value="yes"> Sign up for dental health tips
+                    </label>
+                </fieldset>
+
+                <input type="submit" value="Book Appointment">
+            </form>
+
+            <div class="section">
+                <h3>Contact Us Directly</h3>
+                <p><strong>Address:</strong> 33 Fantail Street, Razole, Queensland.</p>
+                <p><strong>Phone:</strong> 07 5000 5599</p>
+                <p><strong>Fax:</strong> 07 4567 9999</p>
+                <p><strong>Email:</strong> admin@100smilesdentalcare.com.au</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>195 Fantail Street, Cairnville, Queensland</p>
+            <p>&copy; 2025 100SMILES Dental Care</p>
+        </footer>
+    </div>
+</body>
+</html>
